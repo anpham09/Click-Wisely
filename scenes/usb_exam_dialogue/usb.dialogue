@@ -1,16 +1,16 @@
 ~ start
 
-Player: You find a USB drive labeled "Final Exam Key" on the floor. What do you want to do?
-
-- Plug it into my personal laptop instead of a school computer
-	Player: If I use my own laptop, at least I won't put the school computers at risk.
-	System: Still risky! A personal device can be infected too. The label may be there specifically to make you curious enough to plug it in.
-	$> add_item()
-	=> END
+Player: You find a USB drive labeled "Salaries" on the floor. What do you want to do?
 
 - Ask a friend if they want to check what's inside
 	Player: Maybe someone else can see if it's actually an exam key.
 	System: Not a safe solution! Passing the USB to someone else only transfers the risk to another person.
+	$> add_item()
+	=> END
+
+- Plug it into my personal laptop instead of a school computer
+	Player: If I use my own laptop, at least I won't put the school computers at risk.
+	System: Still risky! A personal device can be infected too. The label may be there specifically to make you curious enough to plug it in.
 	$> add_item()
 	=> END
 

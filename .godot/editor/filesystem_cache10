@@ -1,10 +1,10 @@
 f098f8d3115d962055284dee314b4f89
-::res://::1795119949
+::res://::1798243168
 default_bus_layout.tres::AudioBusLayout::1506829534921103537::1792726309::0::1::::<><><>0<>0<><>::
 export_presets.cfg::TextFile::-1::1792934727::0::1::::<><><>0<>0<><>::
 icon.svg::CompressedTexture2D::8529882578444194698::1778935123::1791407142::1::::<><><>0<>0<>c11caf074eddd1c038d637c8c7bf31eb<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.s3tc.ctex::
 README.md::TextFile::-1::1788393445::0::1::::<><><>0<>0<><>::
-::res://addons/::1792728916
+::res://addons/::1797726322
 ::res://addons/dialogue_manager/::1791407142
 balloon.gd::GDScript::6767699911491895410::1779019958::0::1::::<>CanvasLayer<><>0<>0<><>::
 balloon.tscn::PackedScene::8063881965420732935::1779930521::0::1::::<><><>0<>0<><>::uid://c3ola8iy78qbi::::res://addons/dialogue_manager/balloon.gd<>uid://ckvgyvclnwggo::::res://addons/dialogue_manager/dialogue_label.tscn<>uid://bb52rsfwhkxbn::::res://addons/dialogue_manager/dialogue_responses_menu.gd
@@ -86,11 +86,11 @@ find_in_dialogue_view.gd::GDScript::1182765515527006779::1779019512::0::1::::<>P
 find_in_dialogue_view.tscn::PackedScene::1783514634430556025::1779019512::0::1::::<><><>0<>0<><>::uid://q368fmxxa8sd::::res://addons/dialogue_manager/views/find_in_dialogue_view.gd
 main_view.gd::GDScript::5365867961863611872::1779019512::0::1::::<>Control<><>0<>1<><>::
 main_view.tscn::PackedScene::4884668666408697448::1779019512::0::1::::<><><>0<>0<><>::uid://cipjcc7bkh1pc::::res://addons/dialogue_manager/views/main_view.gd<>uid://civ6shmka5e8u::::res://addons/dialogue_manager/components/code_edit.tscn<>uid://dnufpcdrreva3::::res://addons/dialogue_manager/components/files_list.tscn<>uid://ctns6ouwwd68i::::res://addons/dialogue_manager/components/title_list.tscn<>uid://co8yl23idiwbi::::res://addons/dialogue_manager/components/update_button.tscn<>uid://gr8nakpbrhby::::res://addons/dialogue_manager/components/search_and_replace.tscn<>uid://cs8pwrxr5vxix::::res://addons/dialogue_manager/components/errors_panel.tscn<>uid://klpiq4tk3t7a::::res://addons/dialogue_manager/components/code_edit_syntax_highlighter.gd<>uid://cnm67htuohhlo::::res://addons/dialogue_manager/assets/banner.png
-::res://addons/proto_controller/::1792728916
-proto_controller.gd::GDScript::8347117769099577115::1792728913::0::1::::<>CharacterBody3D<><>0<>0<><>::
+::res://addons/proto_controller/::1797726322
+proto_controller.gd::GDScript::8347117769099577115::1797726320::0::1::::<>CharacterBody3D<><>0<>0<><>::
 proto_controller.tscn::PackedScene::3717544648773412845::1792284830::0::1::::<><><>0<>0<><>::uid://dq6n2srjcx340::::res://addons/proto_controller/proto_controller.gd
-::res://models/::1792934548
-::res://models/assets/::1792934548
+::res://models/::1795119994
+::res://models/assets/::1795119994
 ::res://models/assets/dialogue_bg_img/::1791407142
 Screenshot 2026-09-02 at 6.22.12 PM.png::CompressedTexture2D::1096254286898985561::1788387753::1791407142::1::::<><><>0<>0<>4888b7810e324ba65b4d614fe23db081<>res://.godot/imported/Screenshot 2026-09-02 at 6.22.12 PM.png-1889b645e6b9e17ff808192d37d9d505.ctex::
 ::res://models/assets/home_screen/::1792728325
@@ -104,7 +104,7 @@ PAPER FWOOSH 1 AUDIO + VIDEO.mp3::AudioStreamMP3::2464149487064099225::179272723
 updated_walking.wav::AudioStreamWAV::7806885694101515515::1792726201::1792726285::1::::<><><>0<>0<>0e361a0c6404a85e87cca67bcaaaa955<>res://.godot/imported/updated_walking.wav-5650883f6bc09a2fd6fa738727f2a30d.sample::
 WALKING AUDIO.mp3::AudioStreamMP3::5399361572470947933::1792708468::1792708528::1::::<><><>0<>0<>2c262fca74588892b2c42ca606439011<>res://.godot/imported/WALKING AUDIO.mp3-3eecc5ddb7739d9796e0c8352b62c493.mp3str::
 WALKING AUDIO.wav::AudioStreamWAV::6544728157536439220::1792708942::1792708961::1::::<><><>0<>0<>230a14d03723bfb04b3d820d3532cfa8<>res://.godot/imported/WALKING AUDIO.wav-1a42d9323b82ebe482f69defa6dba6d6.sample::
-::res://models/assets/risks items/::1795119968
+::res://models/assets/risks items/::1795119994
 Game Phone small.glb::PackedScene::5884749974900460010::1787680056::1791407143::1::::<><><>0<>0<>aec6de447f23cbc64c29be47f7a48691<>res://.godot/imported/Game Phone small.glb-e18e2bd88cc5016fb5f8685814f8a470.scn::
 Game USB confidential.glb::PackedScene::3339187854874628536::1792246498::1792247298::1::::<><><>0<>0<>37b94abf620b314522bb1ff3e871c0a4<>res://.godot/imported/Game USB confidential.glb-d4a76b43f33988e8d42f0855aaa4969f.scn::
 Game USB final exam Key.glb::PackedScene::5862227864764366057::1792246489::1792247336::1::::<><><>0<>0<>053f448a4f31d0da8d1fc351abd71754<>res://.godot/imported/Game USB final exam Key.glb-300f3b3d0c3985df2ed22458b84543df.scn::
@@ -123,46 +123,51 @@ window_img1_with cat.png::CompressedTexture2D::7621443795793953063::1792933385::
 window_img2_1tree.png::CompressedTexture2D::1811592323705192027::1792933410::1792934244::1::::<><><>0<>0<>84ade81f819c48aa34a8a449360d65b1<>res://.godot/imported/window_img2_1tree.png-80e6de2f0f55a9ff258ff497000db60d.s3tc.ctex::
 window_img3_2trees.png::CompressedTexture2D::8496454081961200611::1792933424::1792934543::1::::<><><>0<>0<>b340e618b2946d8a39709a5ffa57b394<>res://.godot/imported/window_img3_2trees.png-eea5d40941801351103aa8b456d6313b.s3tc.ctex::
 window_img4_nothing.png::CompressedTexture2D::7616991334332689558::1792933438::1792934360::1::::<><><>0<>0<>f99de62dc1cd3717bbd9c8e003a996f7<>res://.godot/imported/window_img4_nothing.png-117aea873b2753e04dcc70288009986f.s3tc.ctex::
-::res://models/decorations/::1792198751
+::res://models/decorations/::1798243219
 Back facing desk + extra.glb::PackedScene::1337209874851272887::1792184996::1792185184::1::::<><><>0<>0<>8c92ac9738bd0ca1507c19a6cac61ad0<>res://.godot/imported/Back facing desk + extra.glb-380dea95567c7bc1ddf7cb77a11ba37e.scn::
+FIXED basic desk.glb::PackedScene::1758989884419839677::1798242087::1798243224::1::::<><><>0<>0<>3f8871c5221be5347d336f080497119f<>res://.godot/imported/FIXED basic desk.glb-863d02bf9a1eb794db63ff48fe598375.scn::
 Game cabinet.glb::PackedScene::7465188935257309905::1786807873::1791407145::1::::<><><>0<>0<>362dbe7f45b19c9903a299bd0523bc73<>res://.godot/imported/Game cabinet.glb-49b01d8bf0cf85863f9e25725a4ae1db.scn::
 Game chair.glb::PackedScene::6010537420833449625::1786807876::1791407146::1::::<><><>0<>0<>4d12313994600198d2b4fc2759900ad2<>res://.godot/imported/Game chair.glb-12a14d56a5e59fafb02dffbd0a4bc7dc.scn::
+Game coffee machine.glb::PackedScene::3711131755709991389::1798242105::1798243225::1::::<><><>0<>0<>e341fbca124ca923c05b511bbb8e32d4<>res://.godot/imported/Game coffee machine.glb-03bc804846e1f51f5b7b22b31af4a060.scn::
 Game Desk.glb::PackedScene::4468631019799128357::1786807874::1791407146::1::::<><><>0<>0<>3219113d20a87a19c707c181869a3143<>res://.godot/imported/Game Desk.glb-0ba44fe1e1cb5913bf0e9599c2ee2293.scn::
 Game Floor Plant ZZ.glb::PackedScene::2068749156535860514::1792198322::1792198748::1::::<><><>0<>0<>44b2a6f19ce61185959b7884232cab0d<>res://.godot/imported/Game Floor Plant ZZ.glb-762ddbb885d19b75f82826758c38544d.scn::
+Game fridge break room.glb::PackedScene::6543674306778095016::1798242110::1798243224::1::::<><><>0<>0<>cf6edef751049630365d4d72fd68113b<>res://.godot/imported/Game fridge break room.glb-244c8c14c108efaa01976e2c8b676cc6.scn::
+Game Microwave break room.glb::PackedScene::2722417558933315875::1798242115::1798243223::1::::<><><>0<>0<>e636771f5bd10860609cf779c43e6058<>res://.godot/imported/Game Microwave break room.glb-0983952ceb1429b8cd36c18ff41f58ba.scn::
 ::res://models/texture/::1786807931
 texture copy.tres::StandardMaterial3D::5535017377353695351::1778969942::0::1::::<><><>0<>0<><>::uid://qbv6rdy2m5di::::res://Assets/fbx/dungeon_texture.png
 texture.tres::StandardMaterial3D::77419719994275202::1778970322::0::1::::<><><>0<>0<><>::uid://bo28ruorwwcwc::::res://Assets/textures/dungeon_texture.png
-::res://scenes/::1795119796
+::res://scenes/::1798243168
+break_room.tscn::PackedScene::7891499724164015964::1798242654::0::1::::<><><>0<>0<><>::uid://bs72ogkvdd7d6::::res://addons/proto_controller/proto_controller.tscn<>uid://djhyjcnt3c6tj::::res://models/assets/music/updated_walking.wav<>uid://c7gdx7fy204ef::::res://models/assets/music/click_sound.wav<>uid://bfgjmtngk7t3d::::res://models/assets/music/Game_main_music.mp3<>uid://b4wvx2hvfyjtl::::res://models/decorations/Game Desk.glb<>uid://demgtof7xtye8::::res://models/decorations/Game cabinet.glb<>uid://crvsw5gker810::::res://models/decorations/Game chair.glb
 credit_screen.tscn::PackedScene::7395197046935791290::1792728621::0::1::::<><><>0<>0<><>::uid://p8r5m07f7yyl::::res://script/credit_screen.gd<>uid://ct1guq4hlqmlb::::res://models/assets/screens/credit_screen.jpg<>uid://c7gdx7fy204ef::::res://models/assets/music/click_sound.wav
 dialogue_manager.tscn::PackedScene::8365390708153604851::1787772244::0::1::::<><><>0<>0<><>::uid://cqgnd34mxs3d4::::res://script/dialogue_manager.gd
 edited_home_screen.tscn::PackedScene::3168832690140336430::1792932603::0::1::::<><><>0<>0<><>::uid://bm0ivdsootf0n::::res://models/assets/home_screen/updated animation.ogv<>uid://bs6b3vwkoxthd::::res://models/assets/screens/updated_home_screen.png
-endgame_failed.tscn::PackedScene::8260597891882580069::1792933285::0::1::::<><><>0<>0<><>::uid://dv3tp65d7looe::::res://script/real_endgame_won.gd<>uid://bfsc0kqtxye20::::res://models/assets/screens/failed_endgame.jpeg
+endgame_failed.tscn::PackedScene::8260597891882580069::1797378821::0::1::::<><><>0<>0<><>::uid://dv3tp65d7looe::::res://script/real_endgame_won.gd<>uid://bfsc0kqtxye20::::res://models/assets/screens/failed_endgame.jpeg
 endgame_won.tscn::PackedScene::4861252290427956154::1792933030::0::1::::<><><>0<>0<><>::uid://dv3tp65d7looe::::res://script/real_endgame_won.gd<>uid://dnv1x7uu7m0ms::::res://models/assets/screens/won_endgame.jpeg
 home_screen.tscn::PackedScene::7112937056898902270::1792932750::0::1::::<><><>0<>0<><>::uid://mn4u6qndlrb::::res://script/home_screen.gd<>uid://bm0ivdsootf0n::::res://models/assets/home_screen/updated animation.ogv<>uid://bs6b3vwkoxthd::::res://models/assets/screens/updated_home_screen.png<>uid://c7gdx7fy204ef::::res://models/assets/music/click_sound.wav<>uid://c20mfyvhge83u::::res://models/assets/screens/click wisely logo.png
 level_changer.gd::GDScript::5693589395906879838::1792284184::0::1::::<>Area3D<><>0<>0<><>::
-main.tscn::PackedScene::3330600775375614132::1794520338::0::1::::<><><>0<>0<><>::uid://b1bbplq6csmt5::::res://script/main.gd<>uid://bs72ogkvdd7d6::::res://addons/proto_controller/proto_controller.tscn<>uid://cyxkguyqwxbly::::res://script/failed_area.gd<>uid://djhyjcnt3c6tj::::res://models/assets/music/updated_walking.wav<>uid://c7gdx7fy204ef::::res://models/assets/music/click_sound.wav<>uid://bbdwggoygq5nh::::res://models/assets/music/PAPER FWOOSH 1 AUDIO + VIDEO.mp3<>uid://bg5exoleaiamy::::res://scenes/Risk Items/usb.tscn<>uid://cg6u5t0ujxr63::::res://script/usb_area.gd<>uid://d2ejye5xbxo04::::res://script/confidential_usb_area.gd<>uid://b0fh32v35kaeo::::res://script/exam_usb_area.gd<>uid://b87h5yun8ri11::::res://scenes/Risk Items/poster_scan.tscn<>uid://yjusiqkrbuut::::res://scenes/Risk Items/poster_email.tscn<>uid://c5sq2kn3i7doq::::res://script/poster_scan_area.gd<>uid://0dmp66q8o51w::::res://script/poster_email_area.gd<>uid://bpnrv560rqgs7::::res://scenes/office.tscn<>uid://c5h0kiedxsiye::::res://scenes/plant.tscn<>uid://cneat5301eh4i::::res://scenes/level_changer.gd<>uid://bfgjmtngk7t3d::::res://models/assets/music/Game_main_music.mp3<>uid://dgt5cicucspfr::::res://models/assets/screens/windows/window_img1_with cat.png<>uid://02swp82cvknr::::res://models/assets/screens/windows/window_img2_1tree.png<>uid://dtb0mfes8785t::::res://models/assets/screens/windows/window_img3_2trees.png<>uid://dgryy78waswug::::res://models/assets/screens/windows/window_img4_nothing.png
+main.tscn::PackedScene::3330600775375614132::1797726320::0::1::::<><><>0<>0<><>::uid://b1bbplq6csmt5::::res://script/main.gd<>uid://bs72ogkvdd7d6::::res://addons/proto_controller/proto_controller.tscn<>uid://cyxkguyqwxbly::::res://script/failed_area.gd<>uid://djhyjcnt3c6tj::::res://models/assets/music/updated_walking.wav<>uid://c7gdx7fy204ef::::res://models/assets/music/click_sound.wav<>uid://bbdwggoygq5nh::::res://models/assets/music/PAPER FWOOSH 1 AUDIO + VIDEO.mp3<>uid://bg5exoleaiamy::::res://scenes/Risk Items/usb.tscn<>uid://cg6u5t0ujxr63::::res://script/usb_area.gd<>uid://d2ejye5xbxo04::::res://script/confidential_usb_area.gd<>uid://b0fh32v35kaeo::::res://script/exam_usb_area.gd<>uid://b87h5yun8ri11::::res://scenes/Risk Items/poster_scan.tscn<>uid://yjusiqkrbuut::::res://scenes/Risk Items/poster_email.tscn<>uid://c5sq2kn3i7doq::::res://script/poster_scan_area.gd<>uid://0dmp66q8o51w::::res://script/poster_email_area.gd<>uid://bpnrv560rqgs7::::res://scenes/office.tscn<>uid://c5h0kiedxsiye::::res://scenes/plant.tscn<>uid://do72stomwxql3::::res://scenes/Risk Items/usb_exam.tscn<>uid://cneat5301eh4i::::res://scenes/level_changer.gd<>uid://bfgjmtngk7t3d::::res://models/assets/music/Game_main_music.mp3<>uid://dgt5cicucspfr::::res://models/assets/screens/windows/window_img1_with cat.png<>uid://02swp82cvknr::::res://models/assets/screens/windows/window_img2_1tree.png<>uid://dtb0mfes8785t::::res://models/assets/screens/windows/window_img3_2trees.png<>uid://dgryy78waswug::::res://models/assets/screens/windows/window_img4_nothing.png
 office.tscn::PackedScene::3467161564364077580::1792330012::0::1::::<><><>0<>0<><>::uid://tb0we4rsi0id::::res://models/decorations/Back facing desk + extra.glb
 plant.tscn::PackedScene::6894493530097580980::1792198824::0::1::::<><><>0<>0<><>::uid://4qd84165dy8i::::res://models/decorations/Game Floor Plant ZZ.glb
-::res://scenes/poster_dialogue/::1794406072
+::res://scenes/poster_dialogue/::1797364300
 balloon.gd::GDScript::7348915378198260295::1794406070::0::1::::<>CanvasLayer<><>0<>0<><>::
 balloon.tscn::PackedScene::6073690029168217139::1792244729::0::1::::<><><>0<>0<><>::uid://dcx4tel84spj0::::res://scenes/poster_dialogue/balloon.gd<>uid://c4q6riod8pwkr::::res://scenes/poster_dialogue/poster.dialogue<>uid://dqp45m0l6d3ap::::res://scenes/poster_dialogue/using phone scan qr code.png<>uid://ckvgyvclnwggo::::res://addons/dialogue_manager/dialogue_label.tscn<>uid://bb52rsfwhkxbn::::res://addons/dialogue_manager/dialogue_responses_menu.gd
-poster.dialogue::Resource::6843260904221324965::1792267758::1792267758::1::::<><><>0<>0<>0e8d5f785c7847ac0bd4cd33c5fcd06c<>res://.godot/imported/poster.dialogue-f0d3b0b28641edd43a92216a1d791a9c.tres::uid://dbs4435dsf3ry::::res://addons/dialogue_manager/dialogue_resource.gd
+poster.dialogue::Resource::6843260904221324965::1797364170::1797364300::1::::<><><>0<>0<>0e8d5f785c7847ac0bd4cd33c5fcd06c<>res://.godot/imported/poster.dialogue-f0d3b0b28641edd43a92216a1d791a9c.tres::uid://dbs4435dsf3ry::::res://addons/dialogue_manager/dialogue_resource.gd
 posterrrr.png::CompressedTexture2D::774634101472467617::1791407883::1791407883::1::::<><><>0<>0<>9f5789b2a443523f83fe6fb866cb5767<>res://.godot/imported/posterrrr.png-521576946cc4057e7495f4b00a0d32b2.ctex::
 using phone scan qr code.png::CompressedTexture2D::8315064251647770791::1792243332::1792243428::1::::<><><>0<>0<>6d89f81871988694fdfcd0e147543afc<>res://.godot/imported/using phone scan qr code.png-fcf608d371eed6ba57d82e93a8be42de.ctex::
-::res://scenes/poster_dialogue (2)/::1794520266
+::res://scenes/poster_dialogue (2)/::1797364300
 balloon.gd::GDScript::5049789881400510223::1794520262::0::1::::<>CanvasLayer<><>0<>0<><>::
 balloon.tscn::PackedScene::3831662255268843213::1792244720::0::1::::<><><>0<>0<><>::uid://cd7fkiuvw0bjr::::res://scenes/poster_dialogue (2)/balloon.gd<>uid://0dff3ylaypte::::res://scenes/poster_dialogue (2)/poster2.dialogue<>uid://c4v6lk21phxa::::res://scenes/poster_dialogue (2)/phone taking poster photo.png<>uid://ckvgyvclnwggo::::res://addons/dialogue_manager/dialogue_label.tscn<>uid://bb52rsfwhkxbn::::res://addons/dialogue_manager/dialogue_responses_menu.gd
 phone taking poster photo.png::CompressedTexture2D::201575653069941154::1792243942::1792244375::1::::<><><>0<>0<>59f28dfe0d5ce3a990e65341187b3009<>res://.godot/imported/phone taking poster photo.png-1808c4f020e2673b05367fe2bbf093c1.ctex::
-poster2.dialogue::Resource::1761228246376206694::1792267743::1792267743::1::::<><><>0<>0<>d5d7ae237d085ef1faca6148f1af8d76<>res://.godot/imported/poster2.dialogue-e6eb3fabb48959fa1d2e3530be25f592.tres::uid://dbs4435dsf3ry::::res://addons/dialogue_manager/dialogue_resource.gd
+poster2.dialogue::Resource::1761228246376206694::1797364170::1797364300::1::::<><><>0<>0<>d5d7ae237d085ef1faca6148f1af8d76<>res://.godot/imported/poster2.dialogue-e6eb3fabb48959fa1d2e3530be25f592.tres::uid://dbs4435dsf3ry::::res://addons/dialogue_manager/dialogue_resource.gd
 poster 2.png::CompressedTexture2D::1431487308741040372::1791408199::1791408245::1::::<><><>0<>0<>87e13c9c1a0a3800687a57a82e5e6d80<>res://.godot/imported/poster 2.png-a7a60c43206a359f5097c87c1f272312.ctex::
-::res://scenes/Risk Items/::1792283325
+::res://scenes/Risk Items/::1797724522
 phone.tscn::PackedScene::7507923389328735623::1788373868::0::1::::<><><>0<>0<><>::uid://cp3u8b83bmkic::::res://models/assets/risks items/Game Phone small.glb
 poster_email.tscn::PackedScene::1704358576625739491::1791418365::0::1::::<><><>0<>0<><>::uid://bbhie1rlutagf::::res://models/assets/risks items/Poster_email.png
 poster_scan.tscn::PackedScene::4769192496736524390::1791401075::0::1::::<><><>0<>0<><>::uid://bervygxkjp1o6::::res://models/assets/risks items/Poster_scan.png
 try.tscn::PackedScene::1250084151337793261::1792283322::0::1::::<><><>0<>0<><>::
-usb.tscn::PackedScene::2869769771875774256::1788373868::0::1::::<><><>0<>0<><>::uid://dq5wdm3tt2aa0::::res://models/assets/risks items/Game USB.glb
+usb.tscn::PackedScene::2869769771875774256::1797724522::0::1::::<><><>0<>0<><>::uid://dq5wdm3tt2aa0::::res://models/assets/risks items/Game USB.glb
 usb_confidential.tscn::PackedScene::3720485665833989806::1792247472::0::1::::<><><>0<>0<><>::uid://bntr63e2jceua::::res://models/assets/risks items/Game USB confidential.glb
-usb_exam.tscn::PackedScene::8209638473383113962::1792247344::0::1::::<><><>0<>0<><>::uid://cprybiewcck30::::res://models/assets/risks items/Game USB final exam Key.glb
+usb_exam.tscn::PackedScene::8209638473383113962::1795119996::0::1::::<><><>0<>0<><>::uid://bbqbvxcw17vkw::::res://models/assets/risks items/Game USB Salaries.glb
 ::res://scenes/tiles_dialogue/::1794521408
 ::res://scenes/tiles_dialogue/tiles_0clue/::1794521382
 0clue.dialogue::Resource::7935963086101924664::1792267662::1792267662::1::::<><><>0<>0<>b91d370bcde80a13a2a95b44731df64e<>res://.godot/imported/0clue.dialogue-f4f5d6a73f231ae1937a5ce0acd0c1ad.tres::uid://dbs4435dsf3ry::::res://addons/dialogue_manager/dialogue_resource.gd
@@ -188,27 +193,27 @@ balloon.tscn::PackedScene::3083542129745493749::1792725540::0::1::::<><><>0<>0<>
 balloon.gd::GDScript::7937006540611630698::1794521405::0::1::::<>CanvasLayer<><>0<>0<><>::
 balloon.tscn::PackedScene::6920252486158930922::1792725540::0::1::::<><><>0<>0<><>::uid://dlc0lq4ggepx7::::res://scenes/tiles_dialogue/tiles_clear/balloon.gd<>uid://cb5pwexjuwrj3::::res://scenes/tiles_dialogue/tiles_clear/clear_tiles.dialogue<>uid://c20mfyvhge83u::::res://models/assets/screens/click wisely logo.png<>uid://ckvgyvclnwggo::::res://addons/dialogue_manager/dialogue_label.tscn<>uid://bb52rsfwhkxbn::::res://addons/dialogue_manager/dialogue_responses_menu.gd
 clear_tiles.dialogue::Resource::4905911832063864802::1792262353::1792262455::1::::<><><>0<>0<>1063c641b4ee34b8064d9c1a9a155fd1<>res://.godot/imported/clear_tiles.dialogue-019a8297f46f61443f7113d9b7b1a7bd.tres::uid://dbs4435dsf3ry::::res://addons/dialogue_manager/dialogue_resource.gd
-::res://scenes/usb_confidential_dialogue/::1794520859
+::res://scenes/usb_confidential_dialogue/::1797364300
 balloon.gd::GDScript::6636423068128530492::1794520858::0::1::::<>CanvasLayer<><>0<>0<><>::
 balloon.tscn::PackedScene::9163422586468224971::1792246804::0::1::::<><><>0<>0<><>::uid://c1sy6hum3t5g7::::res://scenes/usb_confidential_dialogue/balloon.gd<>uid://c0bsomp3x7hc7::::res://scenes/usb_confidential_dialogue/usb.dialogue<>uid://du2dj5fv1hlhj::::res://scenes/usb_confidential_dialogue/confidential usb.png<>uid://ckvgyvclnwggo::::res://addons/dialogue_manager/dialogue_label.tscn<>uid://bb52rsfwhkxbn::::res://addons/dialogue_manager/dialogue_responses_menu.gd
 confidential usb.png::CompressedTexture2D::8618976930736711387::1792246675::1792246728::1::::<><><>0<>0<>1a8628f41985b6eec7f24f3a8bf8040e<>res://.godot/imported/confidential usb.png-12cbdc9e633830f1d759823b442591b2.ctex::
-usb.dialogue::Resource::6530745397831997872::1792267731::1792267731::1::::<><><>0<>0<>432a6f8f1211cffd14da50ed1c6af5c0<>res://.godot/imported/usb.dialogue-1994c6749170fd78acd6bd1415b1d8c6.tres::uid://dbs4435dsf3ry::::res://addons/dialogue_manager/dialogue_resource.gd
-::res://scenes/usb_dialogue/::1794520794
+usb.dialogue::Resource::6530745397831997872::1797364170::1797364300::1::::<><><>0<>0<>432a6f8f1211cffd14da50ed1c6af5c0<>res://.godot/imported/usb.dialogue-1994c6749170fd78acd6bd1415b1d8c6.tres::uid://dbs4435dsf3ry::::res://addons/dialogue_manager/dialogue_resource.gd
+::res://scenes/usb_dialogue/::1797724531
 balloon.gd::GDScript::7528247763557709786::1794520791::0::1::::<>CanvasLayer<><>0<>0<><>::
 balloon.tscn::PackedScene::7769928517894158535::1792247060::0::1::::<><><>0<>0<><>::uid://dfi0e10a0jh2q::::res://scenes/usb_dialogue/balloon.gd<>uid://csc5wcn15jfq1::::res://scenes/usb_dialogue/usb.dialogue<>uid://ckvgyvclnwggo::::res://addons/dialogue_manager/dialogue_label.tscn<>uid://catembewopfmn::::res://scenes/usb_dialogue/regular usb image.png<>uid://bb52rsfwhkxbn::::res://addons/dialogue_manager/dialogue_responses_menu.gd
 regular usb image.png::CompressedTexture2D::4812328901932714065::1792246886::1792246971::1::::<><><>0<>0<>5c7a1263e57a65785b7f64555f8cd11d<>res://.godot/imported/regular usb image.png-81bd8b82ec6a67935c9df825609300b5.ctex::
-usb.dialogue::Resource::6042230231978735094::1792267718::1792267718::1::::<><><>0<>0<>db603ee987b8169e022233c55d024c0b<>res://.godot/imported/usb.dialogue-d5dcfd8c283cdbd67364491c3a7e3dea.tres::uid://dbs4435dsf3ry::::res://addons/dialogue_manager/dialogue_resource.gd
-::res://scenes/usb_exam_dialogue/::1795119796
+usb.dialogue::Resource::6042230231978735094::1797724522::1797724522::1::::<><><>0<>0<>db603ee987b8169e022233c55d024c0b<>res://.godot/imported/usb.dialogue-d5dcfd8c283cdbd67364491c3a7e3dea.tres::uid://dbs4435dsf3ry::::res://addons/dialogue_manager/dialogue_resource.gd
+::res://scenes/usb_exam_dialogue/::1797364301
 balloon.gd::GDScript::7010250397920205008::1794520858::0::1::::<>CanvasLayer<><>0<>0<><>::
 balloon.tscn::PackedScene::2905213850903095897::1795119794::0::1::::<><><>0<>0<><>::uid://c6422gvbpq6ae::::res://scenes/usb_exam_dialogue/balloon.gd<>uid://bx2eekjughcwh::::res://scenes/usb_exam_dialogue/usb.dialogue<>uid://b6apcwx2hw33u::::res://scenes/usb_exam_dialogue/usb salaries image.png<>uid://ckvgyvclnwggo::::res://addons/dialogue_manager/dialogue_label.tscn<>uid://bb52rsfwhkxbn::::res://addons/dialogue_manager/dialogue_responses_menu.gd
 usb final exam image.png::CompressedTexture2D::4499314869306576879::1792247127::1792247157::1::::<><><>0<>0<>a062eb38c5d07220f871ef7c6f1f2d41<>res://.godot/imported/usb final exam image.png-362dfa39e529bbb014ed2de887fe89d3.ctex::
 usb salaries image.png::CompressedTexture2D::4563190355232625276::1795119770::1795119781::1::::<><><>0<>0<>19b9f9a467f8d11278eb85ec402fbec2<>res://.godot/imported/usb salaries image.png-a325d4b2472df55bd109bc72af5b5798.ctex::
-usb.dialogue::Resource::4056752837927891155::1792267698::1792267698::1::::<><><>0<>0<>b7ed20fe9b2fee95f0f127f8935a8b04<>res://.godot/imported/usb.dialogue-0530a0586cec71441ea8d870d7c90463.tres::uid://dbs4435dsf3ry::::res://addons/dialogue_manager/dialogue_resource.gd
-::res://script/::1792933288
+usb.dialogue::Resource::4056752837927891155::1798243282::1798243282::1::::<><><>0<>0<>b7ed20fe9b2fee95f0f127f8935a8b04<>res://.godot/imported/usb.dialogue-0530a0586cec71441ea8d870d7c90463.tres::uid://dbs4435dsf3ry::::res://addons/dialogue_manager/dialogue_resource.gd
+::res://script/::1797726323
 confidential_usb_area.gd::GDScript::9063207909795837519::1792727327::0::1::::<>Area3D<><>0<>0<><>::
 credit_screen.gd::GDScript::1122043553510848811::1792728838::0::1::::<>Node2D<><>0<>0<><>::
 dialogue_manager.gd::GDScript::5909045326436590515::1788371086::0::1::::<>CanvasLayer<><>0<>0<><>::
-exam_usb_area.gd::GDScript::4151940136476933638::1792727386::0::1::::<>Area3D<><>0<>0<><>::
+exam_usb_area.gd::GDScript::4151940136476933638::1795120254::0::1::::<>Area3D<><>0<>0<><>::
 failed_area.gd::GDScript::6505473276033028778::1792285941::0::1::::<>Area3D<><>0<>0<><>::
 global.gd::GDScript::8089325395315887608::1787771810::0::1::::<>Node<><>0<>0<><>::
 home_screen.gd::GDScript::25614741078333463::1792931681::0::1::::<>Node2D<><>0<>0<><>::
@@ -217,5 +222,5 @@ office_area.gd::GDScript::8943739056058078700::1788372909::0::1::::<>Area3D<><>0
 poster_email_area.gd::GDScript::1761671291919203010::1792727386::0::1::::<>Area3D<><>0<>0<><>::
 poster_scan_area.gd::GDScript::6916685711020048312::1792727386::0::1::::<>Area3D<><>0<>0<><>::
 real_endgame_won.gd::GDScript::8692212429110298192::1792933285::0::1::::<>Node2D<><>0<>0<><>::
-usb_area.gd::GDScript::5259239090748148998::1792727327::0::1::::<>Area3D<><>0<>0<><>::
+usb_area.gd::GDScript::5259239090748148998::1797726320::0::1::::<>Area3D<><>0<>0<><>::
 won_endgame.gd::GDScript::144088639150027803::1792270765::0::1::::<>Area3D<><>0<>0<><>::

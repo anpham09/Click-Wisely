@@ -27,14 +27,14 @@ lines = {
 &"character": "Player",
 &"id": "10",
 &"next_id": "11",
-&"text": "The poster looks professional, and nothing seems obviously wrong.",
+&"text": "I'll check with the company or organizer before interacting with the QR code.",
 &"type": "dialogue"
 },
 "11": {
 &"character": "System",
 &"id": "11",
 &"next_id": "12",
-&"text": "Not enough! The poster itself can be the \"pretext\" that makes the QR code seem trustworthy.",
+&"text": "Best choice! You verified the source instead of trusting the poster or hidden link.",
 &"type": "dialogue"
 },
 "12": {
@@ -56,55 +56,6 @@ lines = {
 },
 "13": {
 &"id": "13",
-&"is_snippet": false,
-&"next_id": "end",
-&"next_id_after": "",
-&"type": "goto"
-},
-"14": {
-&"id": "14",
-&"next_id": "15",
-&"type": ""
-},
-"15": {
-&"id": "15",
-&"next_id": "16",
-&"text": "Verify the fundraiser through an official workplace source first",
-&"type": "response"
-},
-"16": {
-&"character": "Player",
-&"id": "16",
-&"next_id": "17",
-&"text": "I'll check with the company or organizer before interacting with the QR code.",
-&"type": "dialogue"
-},
-"17": {
-&"character": "System",
-&"id": "17",
-&"next_id": "18",
-&"text": "Best choice! You verified the source instead of trusting the poster or hidden link.",
-&"type": "dialogue"
-},
-"18": {
-&"id": "18",
-&"mutation": {
-&"expression": Array[Dictionary]([{
-&"function": "add_item",
-&"i": 3,
-&"type": &"function",
-&"value": Array[Array]([Array[Dictionary]([{
-&"i": 12,
-&"type": &"parens_close"
-}])])
-}]),
-&"is_blocking": true
-},
-&"next_id": "19",
-&"type": "mutation"
-},
-"19": {
-&"id": "19",
 &"mutation": {
 &"expression": Array[Dictionary]([{
 &"function": "add_score",
@@ -112,6 +63,55 @@ lines = {
 &"type": &"function",
 &"value": Array[Array]([Array[Dictionary]([{
 &"i": 13,
+&"type": &"parens_close"
+}])])
+}]),
+&"is_blocking": true
+},
+&"next_id": "14",
+&"type": "mutation"
+},
+"14": {
+&"id": "14",
+&"is_snippet": false,
+&"next_id": "end",
+&"next_id_after": "",
+&"type": "goto"
+},
+"15": {
+&"id": "15",
+&"next_id": "16",
+&"type": ""
+},
+"16": {
+&"id": "16",
+&"next_id": "17",
+&"text": "Scan it and carefully check the URL preview before opening",
+&"type": "response"
+},
+"17": {
+&"character": "Player",
+&"id": "17",
+&"next_id": "18",
+&"text": "My phone will show me the link first, so I can check it there.",
+&"type": "dialogue"
+},
+"18": {
+&"character": "System",
+&"id": "18",
+&"next_id": "19",
+&"text": "Safer, but not the best choice. Shortened URLs can hide important details, and 92% of users in one study still continued with shortened phishing URLs.",
+&"type": "dialogue"
+},
+"19": {
+&"id": "19",
+&"mutation": {
+&"expression": Array[Dictionary]([{
+&"function": "add_item",
+&"i": 3,
+&"type": &"function",
+&"value": Array[Array]([Array[Dictionary]([{
+&"i": 12,
 &"type": &"parens_close"
 }])])
 }]),
@@ -134,6 +134,11 @@ lines = {
 },
 "21": {
 &"id": "21",
+&"next_id": "22",
+&"type": ""
+},
+"22": {
+&"id": "22",
 &"is_snippet": false,
 &"next_id": "end",
 &"next_id_after": "",
@@ -142,22 +147,22 @@ lines = {
 "3": {
 &"id": "3",
 &"next_id": "4",
-&"responses": PackedStringArray("3", "9", "15"),
-&"text": "Scan it and carefully check the URL preview before opening",
+&"responses": PackedStringArray("3", "9", "16"),
+&"text": "Look over the poster for anything suspicious before scanning",
 &"type": "response"
 },
 "4": {
 &"character": "Player",
 &"id": "4",
 &"next_id": "5",
-&"text": "My phone will show me the link first, so I can check it there.",
+&"text": "The poster looks professional, and nothing seems obviously wrong.",
 &"type": "dialogue"
 },
 "5": {
 &"character": "System",
 &"id": "5",
 &"next_id": "6",
-&"text": "Safer, but not the best choice. Shortened URLs can hide important details, and 92% of users in one study still continued with shortened phishing URLs.",
+&"text": "Not enough! The poster itself can be the \"pretext\" that makes the QR code seem trustworthy.",
 &"type": "dialogue"
 },
 "6": {
@@ -192,18 +197,12 @@ lines = {
 "9": {
 &"id": "9",
 &"next_id": "10",
-&"text": "Look over the poster for anything suspicious before scanning",
+&"text": "Verify the fundraiser through an official workplace source first",
 &"type": "response"
 }
 }
 raw_text = "~ start
 Player: This poster says I can help families in crisis by scanning the QR code. What should I do?
-
-- Scan it and carefully check the URL preview before opening
-	Player: My phone will show me the link first, so I can check it there.
-	System: Safer, but not the best choice. Shortened URLs can hide important details, and 92% of users in one study still continued with shortened phishing URLs.
-	$> add_item()
-	=> END
 
 - Look over the poster for anything suspicious before scanning
 	Player: The poster looks professional, and nothing seems obviously wrong.
@@ -216,5 +215,12 @@ Player: This poster says I can help families in crisis by scanning the QR code. 
 	System: Best choice! You verified the source instead of trusting the poster or hidden link.
 	$> add_item()
 	$> add_score()
-	=> END"
+	=> END
+
+- Scan it and carefully check the URL preview before opening
+	Player: My phone will show me the link first, so I can check it there.
+	System: Safer, but not the best choice. Shortened URLs can hide important details, and 92% of users in one study still continued with shortened phishing URLs.
+	$> add_item()
+	=> END
+"
 metadata/dialogue_manager_version = "3.10.4"

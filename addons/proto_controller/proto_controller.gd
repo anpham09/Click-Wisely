@@ -372,9 +372,7 @@ func add_score():
 	score += 1
 
 	score_label.text = (
-		"Scores: "
-		+ str(score)
-		+ "/5"
+		"Scores: " + str(score) + "/5"
 	)
 
 
@@ -383,9 +381,7 @@ func add_item():
 	items_reached += 1
 
 	items_label.text = (
-		"Items: "
-		+ str(items_reached)
-		+ "/5"
+		"Items: " + str(items_reached) + "/5"
 	)
 
 	check_items()
@@ -474,16 +470,14 @@ var clues0_balloon_scene = preload(
 
 func check_items():
 
-	# Player hasn't completed all challenges yet
 	if items_reached != 5:
 		return
 
 
-	# Wait until the final challenge dialogue ends
 	await DialogueManager.dialogue_ended
 
 
-	# Correct hole always appears
+
 	correct_hole.visible = true
 	correct_border.visible = true
 
@@ -491,7 +485,6 @@ func check_items():
 	match score:
 
 
-		# 5 / 5
 		5:
 
 			var balloon = clear_balloon_scene.instantiate()
@@ -504,7 +497,6 @@ func check_items():
 			)
 
 
-		# 4 / 5
 		4:
 
 			var balloon = clues4_balloon_scene.instantiate()
@@ -520,7 +512,6 @@ func check_items():
 			clues5_border.visible = true
 
 
-		# 3 / 5
 		3:
 
 			var balloon = clues3_balloon_scene.instantiate()
@@ -538,8 +529,6 @@ func check_items():
 			clues5_hole.visible = true
 			clues5_border.visible = true
 
-
-		# 2 / 5
 		2:
 
 			var balloon = clues2_balloon_scene.instantiate()
@@ -561,7 +550,6 @@ func check_items():
 			clues5_border.visible = true
 
 
-		# 1 / 5
 		1:
 
 			var balloon = clues1_balloon_scene.instantiate()
@@ -586,7 +574,6 @@ func check_items():
 			clues5_border.visible = true
 
 
-		# 0 / 5
 		0:
 
 			var balloon = clues0_balloon_scene.instantiate()
