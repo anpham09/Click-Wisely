@@ -106,7 +106,7 @@ bus = &"SFX"
 [node name="Labels" type="CSGCombiner3D" parent="."]
 
 [node name="Label3D" type="Label3D" parent="Labels"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.25, -7.9)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.25, -7.5951858)
 text = "Level 2 - Break Room"
 font_size = 128
 
