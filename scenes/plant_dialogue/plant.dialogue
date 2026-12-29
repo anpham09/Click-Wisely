@@ -1,0 +1,8 @@
+~ start
+Player: This plant is starting to look like it needs water.
+
+- Water plant
+	=> END
+
+- I’ll do it later
+	=> END

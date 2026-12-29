@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b4nyv0re32j3c"
+path="res://.godot/imported/plant.dialogue-e9c1ca5c54156788def58c7097963bf8.tres"
+
+[deps]
+
+source_file="res://scenes/plant_dialogue/plant.dialogue"
+dest_files=["res://.godot/imported/plant.dialogue-e9c1ca5c54156788def58c7097963bf8.tres"]
+
+[params]
+
+defaults=true
